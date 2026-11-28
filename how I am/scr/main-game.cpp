@@ -3,7 +3,9 @@
 #include "Npc1.hpp"
 #include "colisions.hpp"
 #include "map.hpp"
+#include "models-texture-imp.hpp"
 Npc1 npc; 
+path local;
 int main (){
     InitWindow(1200, 800, "Proto-LCD SAND BOX");
     InitAudioDevice();
@@ -33,7 +35,7 @@ int main (){
     //menu----------------------------------
     Vector2 Mouse;
     Model map = LoadModelFromMesh(GenMeshCube(500, 1, 500));
-    Texture2D grass = LoadTexture("texture/grass.png");
+    Texture2D grass = LoadTexture(local.c_grass);
     map.materials[0].maps[MATERIAL_MAP_DIFFUSE].texture = grass;
     
     while (!WindowShouldClose())

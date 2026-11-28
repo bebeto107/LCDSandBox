@@ -2,7 +2,7 @@
 #include <raylib.h>
 #include <random>
 #include "Npc1.hpp"
-
+#include "models-texture-imp.hpp"
 void load(){
     
 }
