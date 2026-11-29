@@ -9,7 +9,7 @@ class path
 {
 
 public:
-    string grass = "texture/grass.png";
-    const char* c_grass = grass.c_str();
+    const char* c_grass = "texture/grass.png";
+
 };
 
